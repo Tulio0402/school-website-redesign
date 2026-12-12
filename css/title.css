@@ -1,0 +1,18 @@
+.top {
+margin: 0;
+position: relative;
+width: 100%;
+background-color: #666;
+height: 250px;
+opacity: 1;
+text-align: center;
+font-size: 60px;
+font-weight: 100;
+color: white;
+}
+
+.title {
+position: absolute;
+top: 60%;
+left: 100px;
+}
